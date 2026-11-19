@@ -13,7 +13,7 @@
 
 Demo application using the [MIT-licensed Qt 6 bindings for C](https://github.com/rcalixte/libqt6c)
 
-This demo application can be thought of as a simpler instructive template for using the main library than the [examples](https://github.com/rcalixte/libqt6c-examples). Please try out the demo application and start a [discussion](https://github.com/rcalixte/libqt6c/discussions) if you have any questions or issues relevant to this demo application.
+This demo application can be thought of as a simpler instructive template for using the main library than the [Widget-based examples](https://github.com/rcalixte/libqt6c-examples) or the [QML-based examples](https://github.com/rcalixte/libqt6c-examples-qml). Please try out the demo application and start a [discussion](https://github.com/rcalixte/libqt6c/discussions) if you have any questions or issues relevant to this demo application.
 
 ---
 
