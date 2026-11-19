@@ -494,8 +494,7 @@ int main(int argc, char* argv[]) {
 
     map_init(INITIAL_MAP_CAPACITY);
 
-    bool ok = qrc_resources_init();
-    if (!ok)
+    if (!qrc_resources_init())
         fprintf(stderr, "Resource initialization failed!\n");
 
     initialize_app_window();
@@ -504,8 +503,7 @@ int main(int argc, char* argv[]) {
 
     int result = q_application_exec();
 
-    ok = qrc_resources_delete();
-    if (!ok)
+    if (!qrc_resources_delete())
         fprintf(stderr, "Resource deinitialization failed!\n");
 
     while (q_tabwidget_count(app_window.tabs) > 0)
