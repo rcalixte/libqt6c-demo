@@ -93,7 +93,7 @@ pub fn build(b: *std.Build) !void {
     b.installArtifact(exe);
 }
 
-const qt_libraries = [_][]const u8{
+const qt_libraries: []const []const u8 = &.{
     "qabstractitemview",
     "qabstractscrollarea",
     "qaction",
@@ -128,7 +128,7 @@ const qt_libraries = [_][]const u8{
     "qwidget",
 };
 
-const debug_libraries = [_][]const u8{
+const debug_libraries: []const []const u8 = &.{
     "qlabel",
     "qstatusbar",
 };
