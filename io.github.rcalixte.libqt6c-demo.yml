@@ -51,5 +51,5 @@ modules:
           - zig-pkg
       - type: git
         url: https://github.com/rcalixte/libqt6c.git
-        commit: 0fad7569115cf200d783ac194ae5ddcf97d1de9a
-        dest: zig-pkg/libqt6c-6.8.2-DLhhNleaaBMgbcAfk0fUyV1EAEMQQIyKedV-Cu0UcGH5
+        commit: 08f963ecdfe31729283c4bb1b340212706f5fac3
+        dest: zig-pkg/libqt6c-6.8.2-DLhhNlccaRNg9rxB3CvzgkZw68J3-VOpFNfEUqOhwiQM
